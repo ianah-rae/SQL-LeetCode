@@ -1,0 +1,6 @@
+-- Write your PostgreSQL query statement below
+select 
+    class
+from courses
+group by 1
+having count(distinct student) >= 5
